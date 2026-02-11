@@ -1,0 +1,7 @@
+{
+  "name": "Nebula Tavern",
+  "description": "A privacy-first, self-hosted roleplay platform using Gemini 3.0 models. Features immersive chat, visual generation, and voice synthesis with zero data retention on external servers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
